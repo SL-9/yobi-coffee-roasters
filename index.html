@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211916">
+  <meta name="description" content="東京・蔵前の小さな自家焙煎珈琲店をイメージした「余火珈琲焙煎所」。焙煎のこだわり、珈琲豆、喫茶メニューをご紹介します。">
+  <title>余火珈琲焙煎所 | YOBI COFFEE ROASTERS</title>
+  <link rel="icon" href="assets/bean.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#top" aria-label="余火珈琲焙煎所 トップ">
+        <img src="assets/bean.svg" alt="" width="38" height="38">
+        <span><strong>余火珈琲焙煎所</strong><small lang="en">YOBI COFFEE ROASTERS</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>メニュー <span aria-hidden="true">＋</span></button>
+      <nav id="navigation" aria-label="メインナビゲーション">
+        <a href="#roasting">焙煎について</a>
+        <a href="#beans">珈琲豆</a>
+        <a href="#menu">喫茶メニュー</a>
+        <a class="nav-visit" href="#visit">店舗案内 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.jpg" alt="" fetchpriority="high" width="1800" height="1200">
+      <div class="frame hero-inner">
+        <p class="eyebrow hero-kicker" lang="en">KURAMAE, TOKYO <span></span> SMALL BATCH ROASTERY</p>
+        <h1 id="hero-title">豆を焼く。<br>今日を、淹れる。</h1>
+        <p class="hero-description">東京・蔵前の路地にある、小さな自家焙煎所。<br>豆を少しずつ焼いて、一杯ずつ淹れています。</p>
+        <a class="button button-light" href="#beans">珈琲豆を見る <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <div class="hours-bar">
+      <div class="frame hours-inner">
+        <p><span class="hours-dot" aria-hidden="true"></span> 自家焙煎珈琲・豆の販売・喫茶</p>
+        <p><span class="hours-label">営業時間</span> 11:00–18:00 <span class="hours-divider" aria-hidden="true"></span> 火・水曜定休</p>
+      </div>
+    </div>
+
+    <section class="roasting section-space" id="roasting" aria-labelledby="roasting-title">
+      <div class="frame roasting-grid">
+        <figure class="roaster-photo">
+          <img src="assets/roastery.jpg" alt="余火の焙煎機と、冷却トレイに広がる焙煎直後の珈琲豆" width="1450" height="966" loading="lazy">
+          <figcaption>店内の小型焙煎機</figcaption>
+        </figure>
+        <div class="roasting-copy">
+          <p class="eyebrow" lang="en">THE ROASTERY</p>
+          <h2 id="roasting-title">豆に合わせて、<br>火を入れる。</h2>
+          <p>果実のような酸味を残したい豆もあれば、じっくり火を入れて甘みを引き出したい豆もあります。同じ産地でも、届いた豆の香りや状態を見て、焙煎時間と火加減を調整します。</p>
+          <p>店の奥にある小さな焙煎機で少量ずつ焼き、味を確かめてから店頭へ。豆の袋には焙煎日を記しています。</p>
+          <a class="text-link" href="#beans">店頭の珈琲豆を見る <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="beans section-space" id="beans" aria-labelledby="beans-title">
+      <div class="frame">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" lang="en">COFFEE BEANS</p>
+            <h2 id="beans-title">店頭の珈琲豆</h2>
+          </div>
+          <p>ご自宅用に、100gから。<br>抽出器具に合わせてお挽きします。</p>
+        </div>
+        <img class="beans-banner" src="assets/beans.jpg" alt="木のカウンターに並んだ余火の珈琲豆の袋" width="1450" height="966" loading="lazy">
+        <fieldset class="bean-filter" hidden>
+          <legend>焙煎度で絞り込む</legend>
+          <label><input type="radio" name="roast" value="all" checked><span>すべて</span></label>
+          <label><input type="radio" name="roast" value="light"><span>浅煎り</span></label>
+          <label><input type="radio" name="roast" value="medium"><span>中煎り</span></label>
+          <label><input type="radio" name="roast" value="dark"><span>深煎り</span></label>
+        </fieldset>
+        <p class="visually-hidden" role="status" id="bean-status"></p>
+        <ul class="bean-grid" id="bean-list">
+          <li class="bean-card" data-roast="light">
+            <p class="roast-level"><span aria-hidden="true"></span>浅煎り</p>
+            <h3>エチオピア イルガチェフェ</h3>
+            <p class="bean-description">白桃を思わせる甘さと、紅茶のような余韻。</p>
+            <p class="bean-price">¥980 <small>/ 100g</small></p>
+          </li>
+          <li class="bean-card" data-roast="medium">
+            <p class="roast-level"><span aria-hidden="true"></span>中煎り</p>
+            <h3>余火ブレンド</h3>
+            <p class="bean-description">ローストしたナッツの香ばしさと、きび糖のような甘み。</p>
+            <p class="bean-price">¥850 <small>/ 100g</small></p>
+          </li>
+          <li class="bean-card" data-roast="dark">
+            <p class="roast-level"><span aria-hidden="true"></span>深煎り</p>
+            <h3>グアテマラ アンティグア</h3>
+            <p class="bean-description">カカオのようなコク。牛乳を合わせても香りが残ります。</p>
+            <p class="bean-price">¥920 <small>/ 100g</small></p>
+          </li>
+        </ul>
+        <p class="small-print">価格は税込です。豆の銘柄は入荷状況によって変わります。</p>
+      </div>
+    </section>
+
+    <section class="cafe section-space" id="menu" aria-labelledby="menu-title">
+      <div class="frame cafe-grid">
+        <div class="cafe-content">
+          <p class="eyebrow" lang="en">CAFÉ MENU</p>
+          <h2 id="menu-title">喫茶メニュー</h2>
+          <p class="cafe-intro">店頭に並ぶ豆を、一杯から。<br>焼き菓子やプリンもご用意しています。</p>
+          <dl class="menu-list">
+            <div><dt>ハンドドリップ <small>HOT / ICED</small></dt><dd>¥580〜</dd></div>
+            <div><dt>カフェオレ <small>HOT / ICED</small></dt><dd>¥650</dd></div>
+            <div><dt>自家製カスタードプリン</dt><dd>¥520</dd></div>
+            <div><dt>バタートースト</dt><dd>¥420</dd></div>
+          </dl>
+          <p class="small-print">価格は税込です。ドリンクはお持ち帰りもできます。</p>
+          <a class="text-link" href="#visit">営業時間を見る <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="cafe-photos">
+          <img class="coffee-photo" src="assets/coffee.jpg" alt="陶器のカップに注いだハンドドリップ珈琲" width="1200" height="900" loading="lazy">
+          <img class="pudding-photo" src="assets/pudding.jpg" alt="カラメルをかけた自家製カスタードプリン" width="1200" height="900" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section-space" id="visit" aria-labelledby="visit-title">
+      <div class="frame visit-grid">
+        <img class="store-photo" src="assets/shop.jpg" alt="木の扉と大きな窓がある余火珈琲焙煎所の店先" width="1450" height="966" loading="lazy">
+        <div class="visit-content">
+          <p class="eyebrow" lang="en">VISIT US</p>
+          <h2 id="visit-title">店舗案内</h2>
+          <p class="visit-name">余火珈琲焙煎所</p>
+          <dl class="visit-list">
+            <div><dt>エリア</dt><dd>東京都台東区 蔵前周辺</dd></div>
+            <div><dt>最寄り駅</dt><dd>都営浅草線・大江戸線 蔵前駅</dd></div>
+            <div><dt>営業時間</dt><dd>11:00–18:00（喫茶 L.O. 17:30）</dd></div>
+            <div><dt>定休日</dt><dd>火曜日・水曜日</dd></div>
+            <div><dt>お席</dt><dd>カウンター4席・テーブル6席</dd></div>
+            <div><dt>お支払い</dt><dd>現金・クレジットカード・交通系IC</dd></div>
+          </dl>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%94%B5%E5%89%8D%E9%A7%85%20%E6%9D%B1%E4%BA%AC" target="_blank" rel="noopener noreferrer">蔵前駅周辺の地図 <span aria-hidden="true">↗</span><span class="visually-hidden">（新しいタブ）</span></a>
+          <p class="visit-note">店舗設定は架空です。地図は蔵前駅周辺を表示します。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-space" aria-labelledby="faq-title">
+      <div class="frame faq-grid">
+        <div>
+          <p class="eyebrow" lang="en">FAQ</p>
+          <h2 id="faq-title">よくあるご質問</h2>
+        </div>
+        <div>
+          <details><summary>珈琲豆の購入だけでも立ち寄れますか？</summary><p>はい。喫茶のお席が埋まっているときも、店頭で珈琲豆をご購入いただけます。</p></details>
+          <details><summary>豆を買うときに挽いてもらえますか？</summary><p>はい。ペーパードリップやフレンチプレスなど、お使いの器具に合わせてお挽きします。</p></details>
+          <details><summary>喫茶の席は予約できますか？</summary><p>お席はご来店順にご案内しています。ドリンクはテイクアウトもご利用いただけます。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="余火珈琲焙煎所 トップ">
+          <img src="assets/bean.svg" alt="" width="38" height="38" loading="lazy">
+          <span><strong>余火珈琲焙煎所</strong><small lang="en">YOBI COFFEE ROASTERS</small></span>
+        </a>
+        <a class="back-top" href="#top">ページ上部へ <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom">
+        <p>架空の店舗を題材にした自主制作です。店舗情報・価格は架空で、掲載写真はAI生成です。</p>
+        <a href="https://sl9-lab.coresv.com/">制作　SL9 lab <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
